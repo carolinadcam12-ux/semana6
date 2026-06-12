@@ -1,0 +1,8 @@
+Es importante que las plataformas tecnológicas puedan recibir reportes o información enviada por los ciudadanos de forma estructurada porque facilita el análisis y la clasificación de los datos recibidos.
+Cuando la información sigue un formato ordenado, los sistemas pueden procesarla automáticamente sin errores derivados de interpretaciones incorrectas.
+Los reportes estructurados ayudan a priorizar casos, alinear recursos y responder más rápido a incidentes importantes.
+Además, contribuyen a la transparencia y a una mejor rendición de cuentas, ya que los datos se registran de forma clara y consistente.
+Para las autoridades, esto significa tomar decisiones basadas en información confiable y comparable.
+Para los ciudadanos, implica que sus solicitudes y denuncias son tratadas de manera justa y eficiente.
+También reduce el riesgo de pérdida de información crítica y evita que se omitan detalles relevantes.
+En resumen, la estructura en los reportes hace que la comunicación entre ciudadanos y plataformas sea más efectiva y confiable.
